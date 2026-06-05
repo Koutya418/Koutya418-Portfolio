@@ -1,0 +1,54 @@
+doctype html
+html(lang="ja")
+  include include/head.pug
+
+  include include/header.pug
+
+  body
+    br
+    div.container
+      img(id="home_icon", src="img/icon.png")
+      ul.dog_tag
+        h2 About 
+        li 
+          h3 プロフィール
+            ul
+              li ハンドルネーム:こうちゃ
+              li 出身地:関東
+              li 自分を表すと:石橋は叩き壊して鉄橋に架け替えて渡る
+        li
+          h3 趣味
+            ul
+              li 計算機科学
+              li 政治・経済
+              li ティータイム
+        li 
+          h3 お気に入りのサイト
+            ul 
+              li
+                a(href="https://www.tohoho-web.com/") とほほのWWW入門
+              li
+                a(href="https://ecodb.net/") 世界経済のネタ帳
+              li
+                a(href="https://w3e.kanazawa-it.ac.jp/math/") KIT数学ナビゲーション
+      ul.dog_tag
+        li
+          h3 好きな動画
+            p
+            ul 
+              li.
+                <iframe 
+                  src="https://www.youtube.com/embed/NRUiD94aBwI?si=ZASu0lIzT-q-j5PV"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              li.
+                <iframe 
+                    src="https://www.youtube.com/embed/QR2HiWYHhK8?si=f4U25ZJU1s1O6kXZ" 
+                    title="YouTube video player" frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>

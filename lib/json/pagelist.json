@@ -1,0 +1,17 @@
+{
+  "home":{
+    "path": "/",
+    "file": "index.pug",
+    "title": "HOME"
+  },
+  "contact":{
+    "path": "/contact",
+    "file": "contact.pug",
+    "title": "CONTACT"
+  },
+  "portfolio":{
+    "path": "/portfolio",
+    "file": "portfolio.pug",
+    "title": "PORTFOLIO"
+  }
+}
